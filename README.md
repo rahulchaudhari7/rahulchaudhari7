@@ -203,7 +203,6 @@ I focus on **consistent learning, practical projects and continuous improvement*
 </p>
 
 ---
-
 <p align="center">
   ⭐ Thanks for visiting my profile!
 </p>
