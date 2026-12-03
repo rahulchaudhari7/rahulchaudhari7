@@ -16,10 +16,8 @@ I enjoy turning ideas into real-world projects using **Python, Machine Learning,
     <img src="https://img.shields.io/badge/GitHub-rahulchaudhari7-181717?style=for-the-badge&logo=github" />
   </a>
 </p>
-
 ---
 ## 🚀 About Me
-
 * 🎓 Computer Science student specializing in **Artificial Intelligence & Machine Learning**
 * 💻 Building projects with **AI + Full-Stack Development**
 * 🤖 Exploring **Machine Learning, Deep Learning & Generative AI**
@@ -31,7 +29,6 @@ I enjoy turning ideas into real-world projects using **Python, Machine Learning,
 ---
 
 ## 🧠 Tech Stack
-
 ### 💻 Languages
 
 <p>
