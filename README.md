@@ -18,7 +18,6 @@ I enjoy turning ideas into real-world projects using **Python, Machine Learning,
 </p>
 
 ---
-
 ## 🚀 About Me
 
 * 🎓 Computer Science student specializing in **Artificial Intelligence & Machine Learning**
