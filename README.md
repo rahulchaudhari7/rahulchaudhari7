@@ -46,11 +46,9 @@ I enjoy turning ideas into real-world projects using **Python, Machine Learning,
 </p>
 
 ### 🌐 Frontend
-
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,react,tailwind" />
 </p>
-
 ### ⚙️ Backend & Database
 
 <p>
