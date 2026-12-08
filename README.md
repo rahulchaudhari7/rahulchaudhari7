@@ -62,9 +62,7 @@ I enjoy turning ideas into real-world projects using **Python, Machine Learning,
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
 </p>
-
 ---
-
 ## 🚀 Featured Projects
 
 ### 🛒 AgentCart — AI Shopping Assistant
