@@ -1,6 +1,5 @@
 # 👋 Hey, I'm Rahul Chaudhary
 ### 🤖 AI/ML Enthusiast • Full-Stack Developer • Software Engineering Student
-
 I’m a Computer Science student passionate about building projects **AI-powered applications, intelligent systems, and modern full-stack products**.
 I enjoy turning ideas into real-world projects using **Python, Machine Learning, React, Node.js, and MongoDB**.
 
