@@ -125,7 +125,6 @@ https://github.com/rahulchaudhari7/-00-days-of-code
   <img src="./github-metrics.svg" width="95%" alt="GitHub Analytics">
 </p>
 ---
-
 ## 🔥 Contribution Streak
 
 <h2 align="center">🔥 GitHub Contribution Streak</h2>
