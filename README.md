@@ -132,7 +132,6 @@ https://github.com/rahulchaudhari7/-00-days-of-code
   <img src="https://streak-stats.demolab.com?user=rahulchaudhari7&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
 </p>
 ---
-
 ## 🐍 Contribution Snake
 
 <p align="center">
