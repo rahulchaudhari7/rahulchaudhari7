@@ -117,7 +117,6 @@ https://github.com/rahulchaudhari7/-00-days-of-code
 ---
 
 ## 📊 GitHub Analytics
-
 <h2 align="center">📊 GitHub Analytics</h2>
 
 <p align="center">
