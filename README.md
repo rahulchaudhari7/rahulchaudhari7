@@ -33,7 +33,6 @@ I enjoy turning ideas into real-world projects using **Python, Machine Learning,
 </p>
 
 ### 🤖 AI / Machine Learning
-
 <p>
   <img src="https://skillicons.dev/icons?i=python" />
 </p>
