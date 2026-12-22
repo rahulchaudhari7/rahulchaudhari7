@@ -22,7 +22,6 @@ I enjoy turning ideas into real-world projects using **Python, Machine Learning,
 * 🌱 Currently improving **Python, DSA, AI/ML & Backend Development**
 * 🎯 Working toward becoming a **Software Engineer**
 * 💡 Learning by building practical, real-world projects
-
 -
 
 ## 🧠 Tech Stack
