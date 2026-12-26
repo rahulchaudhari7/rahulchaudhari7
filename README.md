@@ -157,8 +157,7 @@ Software Engineering
 └── Backend Architecture
 ```
 
----
-
+--
 ## 🎯 Development Philosophy
 
 ```text
