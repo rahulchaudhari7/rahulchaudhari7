@@ -53,7 +53,6 @@ I enjoy turning ideas into real-world projects using **Python, Machine Learning,
 </p>
 
 ### 🛠️ Tools
-
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
 </p>
