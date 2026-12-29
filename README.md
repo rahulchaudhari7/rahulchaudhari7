@@ -156,7 +156,6 @@ Software Engineering
 ├── Git & GitHub
 └── Backend Architecture
 ```
-
 --
 ## 🎯 Development Philosophy
 
