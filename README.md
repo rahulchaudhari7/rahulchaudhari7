@@ -25,7 +25,6 @@ I enjoy turning ideas into real-world projects using **Python, Machine Learning,
 -
 ## 🧠 Tech Stack
 ### 💻 Languages
-
 <p>
   <img src="https://skillicons.dev/icons?i=python,cpp,java,javascript" />
 </p>
