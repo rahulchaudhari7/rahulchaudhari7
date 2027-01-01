@@ -134,7 +134,6 @@ https://github.com/rahulchaudhari7/-00-days-of-code
 </p>
 ---
 ## 📚 Currently Learning
-
 ```text
 AI / ML
 ├── Machine Learning
